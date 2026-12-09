@@ -1,20 +1,20 @@
 {
-  "name": "nginx_proxy_manager_sdk",
-  "package": "nginx-proxy-manager-sdk",
-  "version": "1.0.0",
-  "title": "مكتبة nginx_proxy_manager_sdk — مكتبة nginx_proxy_manager_sdk للغة APL للغة APL",
-  "description": "مكتبة nginx_proxy_manager_sdk للغة APL. كلمات عربية للغة APL تلف حزمة nginx_proxy_manager_sdk.",
-  "entry": "nginx_proxy_manager_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nginx-proxy-manager-sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nginx_proxy_manager_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nginx_proxy_manager_sdk"
+ "name": "nginx_proxy_manager_sdk",
+ "package": "nginx-proxy-manager-sdk",
+ "version": "1.0.0",
+ "title": "مكتبة nginx_proxy_manager_sdk للغة APL",
+ "description": "مكتبة nginx_proxy_manager_sdk للغة APL. كلمات عربية للغة APL تلف حزمة nginx_proxy_manager_sdk.",
+ "entry": "nginx_proxy_manager_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nginx-proxy-manager-sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nginx_proxy_manager_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nginx_proxy_manager_sdk"
 }
