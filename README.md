@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة nginx_proxy_manager_sdk للغة APL
 
 مكتبة nginx_proxy_manager_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nginx_proxy_manager_sdk`.
